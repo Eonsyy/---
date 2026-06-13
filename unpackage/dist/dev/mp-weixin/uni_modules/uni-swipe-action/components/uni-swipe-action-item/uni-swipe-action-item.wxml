@@ -1,0 +1,2 @@
+<wxs src="./wx.wxs" module="wxsswipe"></wxs>
+<view class="_div"></view>
